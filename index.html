@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Evidencias - Desarrollo Web</title>
+    <style>
+        /* Estilos generales */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Encabezado */
+        header {
+            background-color: #1e293b;
+            color: #ffffff;
+            text-align: center;
+            padding: 2.5rem 1rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            color: #cbd5e1;
+            font-size: 1.1rem;
+        }
+
+        /* Contenedor principal de los dos bloques */
+        .contenedor-principal {
+            max-width: 1100px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        /* Tarjetas de cada submódulo */
+        .bloque {
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            border-top: 5px solid #2563eb;
+        }
+
+        .bloque.implementa {
+            border-top-color: #059669;
+        }
+
+        .bloque h2 {
+            color: #0f172a;
+            margin-bottom: 0.5rem;
+            font-size: 1.5rem;
+        }
+
+        .bloque p {
+            color: #64748b;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Lista de prácticas */
+        .lista-practicas {
+            list-style: none;
+        }
+
+        .lista-practicas li {
+            margin-bottom: 0.8rem;
+        }
+
+        .lista-practicas a {
+            display: block;
+            padding: 0.85rem 1.2rem;
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .lista-practicas a:hover {
+            background-color: #2563eb;
+            color: #ffffff;
+            border-color: #2563eb;
+            transform: translateX(4px);
+        }
+
+        .bloque.implementa .lista-practicas a:hover {
+            background-color: #059669;
+            border-color: #059669;
+        }
+
+        /* Pie de página */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Portafolio de Evidencias</h1>
+        <p>Submódulos: Construye e Implementa Aplicaciones Web</p>
+    </header>
+
+    <main class="contenedor-principal">
+        
+        <!-- BLOQUE 1: CONSTRUYE APLICACIONES WEB -->
+        <section class="bloque construye">
+            <h2>Construye Aplicaciones Web</h2>
+            <p>Evidencias y prácticas de desarrollo frontend, estructura HTML y diseño CSS.</p>
+            
+            <ul class="lista-practicas">
+                <li>
+                    <a href="https://ruizchavoyakateryn24-rgb.github.io/iaw_practica1/" target="_blank">
+                        Práctica 1 - Uso de Header
+                    </a>
+                </li>
+                <li>
+                    <!-- Pega aquí el enlace completo de tu práctica 2 dentro de href="" -->
+                    <a href="URL_DE_TU_PRACTICA_2" target="_blank">
+                        Práctica 2 - (Agregar título de la práctica)
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- BLOQUE 2: IMPLEMENTA APLICACIONES WEB -->
+        <section class="bloque implementa">
+            <h2>Implementa Aplicaciones Web</h2>
+            <p>Evidencias de despliegue, configuración de servidores y publicación en la nube.</p>
+            
+            <ul class="lista-practicas">
+                <li>
+                    <a href="#" target="_blank">
+                        Práctica 1 - Próximamente
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Desarrollado por Kateryn Ruiz Chavoya &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
